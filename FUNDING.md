@@ -1,6 +1,6 @@
 # Funding Disclosure
 
-Work: PP-SPEC-077 Prooflock: The Dead Canary Protocol
+Work: PP-SPEC-077 ProofSwarm: The Dead Canary Protocol
 Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
