@@ -4,9 +4,9 @@
 
 > **Ownership and Attribution Notice**
 >
-> ProofSwarm and the Dead Canary Protocol (PP-SPEC-077) are authored by **Craig Ellrod** (Craig Thomas Ellrod and published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
+> ProofSwarm and the Dead Canary Protocol (PP-SPEC-077) are authored by **Craig Thomas Ellrod** and published as part of **Proof Protocol**. Copyright (c) 2026 Craig Thomas Ellrod.
 >
-> Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
+> Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Thomas Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
 >
 > Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 >
@@ -104,7 +104,7 @@ Proof of Control and Proof of Efficacy are different claims. Proof of Control es
 
 ## Status
 
-Draft, version 0.8.0, 2026-10-20. Maintained by Craig Thomas Ellrod. as part of Proof Protocol.
+Draft, version 0.8.0, 2026-10-20. Maintained by Craig Thomas Ellrod as part of Proof Protocol.
 
 Where results live: every commitment, witness root, fingerprint, and result is published to a registry conforming to [PP-SPEC-004](https://github.com/proofprotocol/registry-api-spec), the ProofRegister API. The public instance is [proofregister.com](https://proofregister.com).
 

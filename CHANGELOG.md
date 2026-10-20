@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-10-20 (licensor)
+
+- Licensor, copyright holder, maintainer and author: Craig Thomas Ellrod. Contact: CraigEllrod@gmail.com.
+- LICENSE.md: ProofStamp named as a Mark; new C9 makes ProofStamp issuance exclusive to the Licensor and excludes it from any transfer to PESA. ETHICS.md section 4 states the same.
+
 ## 0.8.0 (2026-10-20)
 - Sealed content reveal (9.1, 9.4): each commitment binds a salted content digest `d_i`. The public reveal carries the digest, color, path, effect, flags and nonce, enough to recompute `R` and adjudicate. Canary content and salt are released at `holder_only` to the Holder and Content Verifiers. Results state who checked the content and when.
 - Canary and order domain-separation tags move to `DCP-2` (record IDs keep `DCP-1:record`); runs committed under `DCP-1:canary` stay valid under their own version.
