@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 (maintainer)
+- Maintainer is Craig Thomas Ellrod. The Proof Economy Standards Alliance (PESA) is planned and not yet formed; it is referenced only as a future body. Citation publisher set to Zenodo. AI disclosure lines updated.
+
 ## Unreleased (2026-10-29)
 - 21.15.4 Authorship Disclosure: shares stated by the authors are self-attested, method `self_attested`, the author's own claim and not a measurement. `self_estimated` remains valid with the same meaning. Schema enum, conformance checklist, and this repository's own disclosures updated.
 - RELATED-WORK.md: machine-readable list of known related work by others, with dates and whether anything was drawn from it; referenced from SPEC.md, README.md and ACKNOWLEDGEMENTS.md.
